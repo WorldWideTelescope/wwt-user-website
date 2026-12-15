@@ -34,16 +34,16 @@ The WWT ecosystem includes a [Windows application][windows-client], an
 
 <section class="flex-cards">
 
-{% card(text="Why Roman?", url="https://projects.cosmicds.cfa.harvard.edu/why-roman", html=1, targetblank=1) %}
-<b>Learn why NASA's launching a new telescope!</b> Discover Roman with a WWT-powered interactive
+{% card(text="Roman's First Images", url="https://projects.cosmicds.cfa.harvard.edu/roman-first-images", html=1, targetblank=1) %}
+<b>Discover Roman's First Images!</b> Explore the images with a curated set of tours and comparisons.
 {% end %}
 
-{% card(text="Track Artemis II", url="https://projects.cosmicds.cfa.harvard.edu/artemis-ii/", html=1, targetblank=1) %}
-<b>Want to track NASA's Artemis II?</b> View its position and mission trajectory in WWT.
+{% card(text="Roman in the webclient", url="https://worldwidetelescope.org/webclient/#/place=Roman", html=1, targetblank=1) %}
+<b>Want to explore Roman even more?</b> View Roman's new images in the WWT webclient.
 {% end %}
 
-{% card(text="Compare Hubble and Webb in WWT!", url="https://web.wwtassets.org/specials/2023/cosmicds-carina/", html=1, targetblank=1) %}
-<b>Want to see in the infrared like JWST can?</b> It’s easy with WorldWide Telescope.
+{% card(text="Voyager at 1 Light Day", url="https://projects.cosmicds.cfa.harvard.edu/voyager-light-day", html=1, targetblank=1) %}
+<b>How did Voyager get so far from home?</b> Track its entire decades-long journey inside of WWT.
 {% end %}
 
 {% card(text="Explore other beautiful JWST images", url="https://web.wwtassets.org/specials/2023/jwst-aas241/", html=1, targetblank=1) %}
